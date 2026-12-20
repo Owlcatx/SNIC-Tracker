@@ -20,6 +20,10 @@
   .notice p { margin: 0; }
   .notice p + p { margin-top: 8px; }
   .notice strong { color: #ffd58a; }
+  .priority-legend { display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; margin:0 3px 18px; font-size:13px; font-weight:600; color:#c4d1df; }
+  .priority-legend span { display:inline-flex; align-items:center; gap:8px; }
+  .priority-line { display:inline-block; width:32px; height:0; border-top:4px solid #D94B4B; }
+  .priority-line.dashed { border-top-style:dashed; }
   .routes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 11px; }
   .route { aspect-ratio: 1.25; min-height: 91px; border-radius: 13px; display: flex; align-items: center; justify-content: center; padding: 10px 5px; text-align: center; text-decoration: none; font-weight: 800; font-size: clamp(14px,4vw,19px); line-height: 1.2; background: var(--route); color: var(--ink,#fff); border: 1px solid #ffffff2b; box-shadow: 0 3px 8px #0003; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   .route:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
@@ -48,9 +52,13 @@
 </header>
 <main>
   <aside class="notice" aria-label="Testing and tracking information">
-    <p><strong>Testing phase:</strong> This tool is currently being tested. Bugs may occur & route data may be inaccurate.</p>
+    <p><strong>Testing phase:</strong> This tool is currently being tested. Route tracking data may be inaccurate.</p>
     <p><strong>GPS tracking:</strong> Keep the selected route's browser tab open and active, with Location Services and precise location access enabled, to record your route.</p>
   </aside>
+  <div class="priority-legend" aria-label="Route priority legend">
+    <span><i class="priority-line" aria-hidden="true"></i>Priority 1 (P1)</span>
+    <span><i class="priority-line dashed" aria-hidden="true"></i>Priority 2 (P2)</span>
+  </div>
   <h2>Select a route</h2>
   <nav class="routes" aria-label="Snow and ice control routes">
     <a class="route black" href="https://owlcatx.github.io/Black-snic-tracker/">Black</a>
