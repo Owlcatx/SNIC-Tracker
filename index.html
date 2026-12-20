@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#131a22">
+<meta name="color-scheme" content="dark">
+<title>SNIC Tracker · Select a Route</title>
+<style>
+  * { box-sizing: border-box; }
+  :root { color-scheme: dark; }
+  html, body { margin: 0; min-height: 100%; background: #10151b; color: #e8eef6; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  body { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  header { background: #131a22; border-bottom: 1px solid #2a3542; }
+  .header-inner { max-width: 650px; margin: auto; padding: 22px 20px 20px; }
+  h1 { margin: 0; font-size: 21px; line-height: 1.15; letter-spacing: .075em; font-weight: 800; }
+  main { max-width: 650px; margin: 0 auto; padding: 22px 16px 30px; }
+  h2 { font-size: 15px; font-weight: 600; color: #aebdcd; margin: 0 3px 14px; }
+  .routes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 11px; }
+  .route { aspect-ratio: 1.25; min-height: 91px; border-radius: 13px; display: flex; align-items: center; justify-content: center; padding: 10px 5px; text-align: center; text-decoration: none; font-weight: 800; font-size: clamp(14px,4vw,19px); line-height: 1.2; background: var(--route); color: var(--ink,#fff); border: 1px solid #ffffff2b; box-shadow: 0 3px 8px #0003; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  .route:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .route:active { filter: brightness(1.14); transform: scale(.97); }
+  .black { --route: #080a0d; border-color: #66717e; }
+  .brown { --route: #77513e; }
+  .dark-blue { --route: #224a92; }
+  .gold { --route: #edbb40; --ink: #211806; }
+  .green { --route: #237648; }
+  .light-blue { --route: #80c4f2; --ink: #14283a; }
+  .pink { --route: #eda2ca; --ink: #362033; }
+  .purple { --route: #7150a0; }
+  .red { --route: #ad343e; }
+  @media(min-width: 520px) {
+    .routes { gap: 15px; }
+    .route { aspect-ratio: 1.5; }
+    main { padding: 30px 20px; }
+  }
+  @media(max-width: 320px) { .routes { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+  @media(prefers-reduced-motion: reduce) { .route:active { transform: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner"><h1>SNIC TRACKER</h1></div>
+</header>
+<main>
+  <h2>Select a route</h2>
+  <nav class="routes" aria-label="Snow and ice control routes">
+    <a class="route black" href="https://owlcatx.github.io/Black-snic-tracker/">Black</a>
+    <a class="route brown" href="https://owlcatx.github.io/Brown-snic-tracker/">Brown</a>
+    <a class="route dark-blue" href="https://owlcatx.github.io/Dark-Blue-snic-tracker/">Dark Blue</a>
+    <a class="route gold" href="https://owlcatx.github.io/Gold-snic-tracker/">Gold</a>
+    <a class="route green" href="https://owlcatx.github.io/Green-snic-tracker/">Green</a>
+    <a class="route light-blue" href="https://owlcatx.github.io/Light-Blue-snic-tracker/">Light Blue</a>
+    <a class="route pink" href="https://owlcatx.github.io/Pink-snic-tracker/">Pink</a>
+    <a class="route purple" href="https://owlcatx.github.io/Purple-snic-tracker/">Purple</a>
+    <a class="route red" href="https://owlcatx.github.io/Red-snic-tracker/">Red</a>
+  </nav>
+</main>
+</body>
+</html>
