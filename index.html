@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#131a22">
 <meta name="color-scheme" content="dark">
-<title>SNIC Tracker · Select a Route</title>
+<title>District 5 Sander Routes</title>
 <style>
   * { box-sizing: border-box; }
   :root { color-scheme: dark; }
@@ -13,9 +13,13 @@
   body { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
   header { background: #131a22; border-bottom: 1px solid #2a3542; }
   .header-inner { max-width: 650px; margin: auto; padding: 22px 20px 20px; }
-  h1 { margin: 0; font-size: 21px; line-height: 1.15; letter-spacing: .075em; font-weight: 800; }
+  h1 { margin: 0; font-size: 21px; line-height: 1.15; letter-spacing: .015em; font-weight: 800; }
   main { max-width: 650px; margin: 0 auto; padding: 22px 16px 30px; }
   h2 { font-size: 15px; font-weight: 600; color: #aebdcd; margin: 0 3px 14px; }
+  .notice { border-left: 3px solid #e8af49; background: #202a34; border-radius: 7px; padding: 12px 13px; margin: 0 0 19px; color: #dce5ef; font-size: 13px; line-height: 1.5; }
+  .notice p { margin: 0; }
+  .notice p + p { margin-top: 8px; }
+  .notice strong { color: #ffd58a; }
   .routes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 11px; }
   .route { aspect-ratio: 1.25; min-height: 91px; border-radius: 13px; display: flex; align-items: center; justify-content: center; padding: 10px 5px; text-align: center; text-decoration: none; font-weight: 800; font-size: clamp(14px,4vw,19px); line-height: 1.2; background: var(--route); color: var(--ink,#fff); border: 1px solid #ffffff2b; box-shadow: 0 3px 8px #0003; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   .route:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
@@ -40,9 +44,13 @@
 </head>
 <body>
 <header>
-  <div class="header-inner"><h1>SNIC TRACKER</h1></div>
+  <div class="header-inner"><h1>District 5 Sander Routes</h1></div>
 </header>
 <main>
+  <aside class="notice" aria-label="Testing and tracking information">
+    <p><strong>Testing phase:</strong> This tool is currently being tested. Route tracking data may be inaccurate.</p>
+    <p><strong>GPS tracking:</strong> Keep the selected route's browser tab open and active, with Location Services and precise location access enabled, to record your route.</p>
+  </aside>
   <h2>Select a route</h2>
   <nav class="routes" aria-label="Snow and ice control routes">
     <a class="route black" href="https://owlcatx.github.io/Black-snic-tracker/">Black</a>
